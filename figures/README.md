@@ -46,6 +46,18 @@ No illustrative graph should be presented as an actual experimental result.
 **Description:** Comparison of mean recovery episodes across environmental phases 2–5 for RESET, Q-learning-only and BFS-guided repair.
 
 **Key observations:**
+
+## Figure 3 — Experiment 042: Cumulative Recovery Cost
+
+![Experiment 042 Cumulative Recovery Cost](ORBIT_Experiment_042_Cumulative_Recovery_Cost.png)
+
+This figure compares cumulative recovery cost across multiple environment sequences.
+
+- RESET: 122.08 ± 17.42
+- Q-learning-only: 57.50 ± 16.29
+- BFS-guided repair: 0.00 ± 0.00
+
+Error bars represent ±1 sample standard deviation.
 - Q-learning-only recorded fewer recovery episodes than RESET in every displayed phase.
 - Q-learning-only recovery cost decreased across the displayed phases.
 - BFS-guided repair recorded zero recovery cost in the tested conditions.
