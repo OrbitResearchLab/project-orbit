@@ -49,7 +49,8 @@ No illustrative graph should be presented as an actual experimental result.
 
 ## Figure 3 — Experiment 042: Cumulative Recovery Cost
 
-![Experiment 042 Cumulative Recovery Cost](ORBIT_Experiment_042_Cumulative_Recovery_Cost.png)
+![Experiment 042 Cumulative Recovery Cost](Experiment042_CumulativeRecoveryCostAcrossEnvironmentSequences.png)
+
 
 This figure compares cumulative recovery cost across multiple environment sequences.
 
