@@ -58,3 +58,14 @@ This figure compares cumulative recovery cost across multiple environment sequen
 - BFS-guided repair: 0.00 ± 0.00
 
 Error bars represent ±1 sample standard deviation.
+
+## Figure 4 — Consolidated Recovery-Cost Reduction
+
+Compares the percentage reduction in mean recovery cost achieved by
+Q-learning-only relative to RESET across six experimental conditions.
+
+The largest reduction was observed in Experiment 040C — Very Hard
+(80.0%).
+
+Note: Comparisons are within experimental conditions because the
+experimental protocols differ.
