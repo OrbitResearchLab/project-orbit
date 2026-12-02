@@ -70,12 +70,11 @@ Project ORBIT provides a controlled experimental investigation of knowledge rete
 
 The repository will contain:
 
-- `research/` — Main research report.
-- `technical/` — Technical appendix and methodology.
-- `experiments/` — Python experiment implementations.
-- `results/` — Experimental outputs.
-- `figures/` — Research visualisations.
-
+- [research/](research/) — Main research report.
+- [technical/](technical/) — Technical appendix and methodology.
+- [experiments/](experiments/) — Python experiment implementations.
+- [results/](results/) — Experimental outputs.
+- [figures/](figures/) — Research visualisations.
 ## 9. Research Scope
 
 Project ORBIT is a computational research project. Its findings do not establish equivalent performance in robotics, autonomous vehicles, or other real-world systems.
