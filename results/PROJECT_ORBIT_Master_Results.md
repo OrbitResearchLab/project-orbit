@@ -64,3 +64,19 @@
 Across Experiments 040C, 041 and 042, retaining and updating learned Q-values generally reduced recovery cost relative to resetting the agent. BFS-guided repair achieved immediate or zero-recovery-cost adaptation in the tested conditions.
 
 Together, these experiments provide evidence that knowledge retention and planning-assisted policy repair are promising approaches for adaptation in changing gridworld environments.
+
+### 7. Definition of Recovery Cost
+
+Recovery episodes represent the number of training episodes
+required for an agent to reach an evaluation success rate
+of at least 90% following an environmental change.
+
+Recovery cost is zero when the agent already meets the
+90% threshold immediately after the intervention.
+
+For Experiment 041B, phases that fail to reach the threshold
+within the adaptation budget are charged the full
+200-episode budget.
+
+Checkpoint intervals and evaluation procedures vary
+between experiments, as documented in the Technical Appendix.
