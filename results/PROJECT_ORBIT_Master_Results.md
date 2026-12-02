@@ -80,3 +80,17 @@ within the adaptation budget are charged the full
 
 Checkpoint intervals and evaluation procedures vary
 between experiments, as documented in the Technical Appendix.
+
+### 8. Statistical Reporting
+
+The reported values use mean ± standard deviation (SD).
+
+- Experiment 040C uses sample standard deviation.
+- Experiments 041B and 042 use population standard deviation.
+
+These statistical conventions are retained as implemented
+in the respective experiment analyses.
+
+The reported statistics are descriptive summaries.
+No inferential statistical tests or confidence intervals
+are reported in this document.
