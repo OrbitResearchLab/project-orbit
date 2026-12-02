@@ -60,6 +60,7 @@ This figure compares cumulative recovery cost across multiple environment sequen
 Error bars represent ±1 sample standard deviation.
 
 ## Figure 4 — Consolidated Recovery-Cost Reduction
+![Figure 4 — Consolidated Recovery-Cost Reduction](ORBIT_Consolidated_Recovery_Cost_Reduction.png)
 
 Compares the percentage reduction in mean recovery cost achieved by
 Q-learning-only relative to RESET across six experimental conditions.
